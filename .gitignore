@@ -1,0 +1,40 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+.envrc
+credentials.json
+*credentials*.json
+client_secret*.json
+token.json
+*.pem
+*.key
+
+# Runtime State, Locks & Logs (contain private Gmail IDs / recipient data)
+state.json
+state.json.tmp
+.followup.lock
+log.txt
+*.log
+EMAILS.md
+SIMULATION_REPORT.md
+
+# Personal Recipient Name Overrides
+overrides.json
+overrides.*.json
+!overrides.example.json
+
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local IDE / Tooling / OS
+.qodo/
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.bak

@@ -1,0 +1,54 @@
+{
+  "closers": ["", "Thank you for your time.", "Thanks so much.", "Much appreciated.", "Thank you in advance.", "Thank you for considering it."],
+  "steps": [
+    {"theme": "gentle check-in", "lines": [
+      "Following up on my last email to see if you have had a chance to read it.",
+      "Just circling back on my earlier note. Would you have a moment to glance at my resume?",
+      "I wanted to check whether my previous email reached you and whether you had a chance to review it.",
+      "Quick follow up on my last email to see if you had a moment to look at my resume.",
+      "I am following up on my earlier email in case it got lost in a busy inbox.",
+      "Checking in on my previous email to see if you have had a chance to read it."]},
+    {"theme": "busy day", "lines": [
+      "I know your days get busy, so I would greatly appreciate a few minutes of your time to review my resume.",
+      "I realize how full your inbox must be, so thank you in advance for taking a few minutes to review my resume.",
+      "I know how demanding your schedule is, and I would be very grateful if you could spare a few minutes to look at my resume.",
+      "I understand you have a lot on your plate, but I would truly appreciate a quick look at my resume when you can.",
+      "I am aware how busy things get, so even a few minutes of your attention on my resume would mean a lot.",
+      "I know your time is valuable, and I would sincerely appreciate it if you could review my resume when you get a moment."]},
+    {"theme": "buried applications", "lines": [
+      "I know it is hard to follow up on everyone, and my resume may have been buried among thousands of applicants, so I would really appreciate it if you could view it or share a time for an interview.",
+      "With so many applicants, I understand a resume can easily slip through the cracks, so I wanted to make sure mine reached you. Could you take a quick look or suggest a time to talk?",
+      "I realize you may be reviewing hundreds of applications, and I would hate for mine to get lost, so could you take a quick look at my resume?",
+      "Since resumes can easily get buried in a large applicant pool, I wanted to bring mine back to your attention. Would you be open to a short conversation?",
+      "I understand it is difficult to respond to every applicant, but I would be truly grateful if you could review my resume or let me know a time that suits you for an interview.",
+      "I know my application is one of many, so I wanted to gently resurface it in case it was overlooked."]},
+    {"theme": "still interested", "lines": [
+      "Just a gentle nudge that I am still very interested in this role and happy to share anything that helps your review.",
+      "I remain genuinely excited about this opportunity and would be glad to provide anything else you need.",
+      "I wanted to reaffirm my interest in this position and offer any additional information that would help.",
+      "My interest in this role is as strong as ever, and I am happy to send over anything that would be useful.",
+      "I am still very keen on this opportunity and would welcome the chance to discuss how I can contribute.",
+      "This role remains a great fit for my experience, and I would love the chance to talk about it."]},
+    {"theme": "short call", "lines": [
+      "If a quick 15 minute call is easier than email, I am happy to work around your schedule.",
+      "I am flexible on timing, so please feel free to suggest any slot for a short call that suits you.",
+      "Would a brief call this week or next be possible? I am happy to fit around your availability.",
+      "If it is simpler to talk than to write, I can make myself available at any time that works for you.",
+      "A short call would be a great way to introduce myself, and I am glad to adapt to your calendar.",
+      "I would welcome a brief conversation whenever it suits you, even just ten minutes."]},
+    {"theme": "right person", "lines": [
+      "If you are not the right person for this, could you point me to whoever handles hiring for this role?",
+      "If someone else on your team manages these applications, I would be grateful for an introduction.",
+      "Should this be handled by a colleague, I would appreciate it if you could forward my resume or share their contact.",
+      "If I have reached the wrong person, would you mind directing me to the right hiring contact?",
+      "In case someone else is reviewing candidates for this role, could you let me know who I should follow up with?",
+      "If there is a better person to speak with about this position, I would be thankful for a pointer."]},
+    {"theme": "status update", "lines": [
+      "Whenever you get a moment, I would appreciate any update on my application, even a quick yes or no.",
+      "Even a brief update on where my application stands would be a big help whenever you have a moment.",
+      "I would value any update on the status of my application, however short.",
+      "If there is any news on my application, positive or otherwise, I would really appreciate hearing it.",
+      "A quick note on where things stand with my application would be very helpful whenever you can.",
+      "I would be grateful for a short update on my application when your schedule allows."]}
+  ]
+}

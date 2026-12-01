@@ -1,0 +1,29 @@
+{
+  "my_name": "Your Name",
+  "my_title": "",
+  "my_link": "",
+  "my_phone": "",
+  "closing": "Best,",
+
+  "include_labels": ["outbound", "warm leads", "warm lead"],
+  "include_unlabeled_threads": true,
+  "unlabeled_keywords": ["application", "apply", "applying", "resume", "cv"],
+  "max_recipients": 3,
+
+  "excluded_labels": ["interviews", "interview", "scheduled", "rejections", "rejection", "dead", "future"],
+  "continue_after_reply_labels": ["warm leads", "warm lead"],
+  "stop_label": "followup-stop",
+  "active_label": "followup-active",
+
+  "gap_days_min": 3,
+  "gap_days_max": 4,
+  "start_lookback_days": 90,
+  "search_window_days": 90,
+  "max_cycles": 0,
+
+  "trial_drafts": 5,
+  "max_emails_per_day": 75,
+  "max_emails_per_run": 75,
+  "skip_weekends": true,
+  "jitter_seconds": [30, 75]
+}
