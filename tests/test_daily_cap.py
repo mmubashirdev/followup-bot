@@ -48,7 +48,6 @@ cfg = {
     "max_recipients": 3,
     "excluded_labels": ["interviews", "scheduled"],
     "stop_label": "followup-stop",
-    "active_label": "followup-active",
     "gap_days_min": 3,
     "gap_days_max": 4,
     "start_lookback_days": 90,

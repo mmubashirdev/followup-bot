@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from email.message import EmailMessage
 from email.utils import getaddresses, parseaddr
 
-from logic import STEPS, decide, deduplicate_threads, reopen_warm_reply
+from logic import STEPS, decide, deduplicate_threads, reopen_warm_reply, _company_domain, continues_after_reply
 from messages import build_message, choose, first_name, validate
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -58,6 +58,15 @@ def apply_env_config(cfg):
                              ("MAX_EMAILS_PER_RUN", "max_emails_per_run")]:
         if os.environ.get(env_key, "").isdigit():
             out[cfg_key] = int(os.environ[env_key])
+    # Reject any display name that contains a newline or carriage return.
+    # Python's EmailMessage raises on CRLF in header values, but catching it
+    # here produces a clearer error before any Gmail API call is made.
+    my_name = out.get("my_name", "")
+    if my_name and ("\n" in my_name or "\r" in my_name):
+        raise ValueError(
+            "my_name contains a newline character, which is not allowed in email headers. "
+            "Check MY_NAME in .env or my_name in config.json."
+        )
     return out
 
 
@@ -93,9 +102,17 @@ class RunLock:
             finally:
                 self.fp.close()
                 self.fp = None
+                try:
+                    os.unlink(self.path)
+                except OSError:
+                    pass
 
 
 def load_json(name, default=None):
+    # Anchor to HERE: reject any name that contains a path separator or navigates
+    # above the project root (e.g. "../../../etc/passwd").
+    if os.path.basename(name) != name:
+        raise ValueError(f"load_json: filename must not contain path components, got {name!r}")
     path = os.path.join(HERE, name)
     if not os.path.exists(path) and default is not None:
         return default
@@ -241,6 +258,8 @@ def get_service():
                 matches = glob.glob(os.path.join(HERE, "client_secret*.json"))
                 if matches:
                     cred_file = matches[0]
+                    print(f"[info] No credentials.json found; using {os.path.basename(cred_file)} as the OAuth credential file. "
+                          "Set GOOGLE_CREDENTIALS_FILE in .env to suppress this warning.")
             if os.path.exists(cred_file):
                 flow = InstalledAppFlow.from_client_secrets_file(cred_file, SCOPES)
             elif os.environ.get("OAUTH_CLIENT_ID") and os.environ.get("OAUTH_CLIENT_SECRET"):
@@ -354,7 +373,11 @@ def classify(msg):
 def summarize(thread, labels, me, cfg):
     """Turn a Gmail thread into the plain dict that logic.decide() uses."""
     msgs = [m for m in thread["messages"] if "DRAFT" not in m.get("labelIds", [])]
-    has_draft = len(msgs) != len(thread["messages"])
+    # A draft that also has TRASH label was deleted by the user — treat it as gone.
+    has_draft = any(
+        "DRAFT" in m.get("labelIds", []) and "TRASH" not in m.get("labelIds", [])
+        for m in thread["messages"]
+    )
     if not msgs:
         return None, has_draft
     first = msgs[0]
@@ -372,8 +395,7 @@ def summarize(thread, labels, me, cfg):
                 repliers.append(m_sender)
     ids = {i for m in msgs for i in m.get("labelIds", [])}
     names = [labels.by_id[i][0] for i in ids
-             if i in labels.by_id and labels.by_id[i][1] == "user"
-             and labels.by_id[i][0].lower() != cfg["active_label"].lower()]
+             if i in labels.by_id and labels.by_id[i][1] == "user"]
     to = header(first, "To")
     recips = getaddresses([to, header(first, "Cc")])
     recip_emails = list(dict.fromkeys(
@@ -432,8 +454,17 @@ def candidate_ids(svc, labels, cfg, state, only=None):
     ids = set()
     queries = []
     if only:
+        # Validate that --only looks like an email address before interpolating it
+        # into the Gmail query string.  Spaces, quotes, parentheses, and other
+        # Gmail search operators would let a crafted value change the query scope.
+        only_clean = only.strip()
+        if not re.fullmatch(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}", only_clean):
+            raise ValueError(
+                f"--only value {only_clean!r} does not look like an email address. "
+                "Provide a plain address such as recruiter@example.com."
+            )
         # Restrict to sent mail to avoid picking up emails we *received* from that address.
-        queries.append({"q": f'in:sent to:{only}'})
+        queries.append({"q": f"in:sent to:{only_clean}"})
     else:
         # Always keep tracking known in-progress threads from state.
         ids = {tid for tid, e in state["threads"].items() if not e.get("stopped")}
@@ -441,12 +472,22 @@ def candidate_ids(svc, labels, cfg, state, only=None):
         if cfg.get("include_unlabeled_threads", False):
             kws = cfg.get("unlabeled_keywords", [])
             if kws:
+                # Strip each keyword to plain alphanumeric+hyphen so a rogue value in
+                # config.json cannot inject Gmail search operators (parentheses, quotes,
+                # label:, etc.).
+                safe_kws = [re.sub(r"[^\w\-]", "", k) for k in kws if k]
+                safe_kws = [k for k in safe_kws if k]
+                if not safe_kws:
+                    safe_kws = []
                 # Search subject lines only — body/keyword matches across all sent mail
                 # are far too broad (e.g. "engineer", "role") and make runs crawl.
-                kw_expr = " OR ".join(kws)
-                queries.append({"q": f'in:sent newer_than:{window}d subject:({kw_expr})'})
+                if safe_kws:
+                    kw_expr = " OR ".join(safe_kws)
+                    queries.append({"q": f"in:sent newer_than:{window}d subject:({kw_expr})"})
+                else:
+                    queries.append({"q": f"in:sent newer_than:{window}d"})
             else:
-                queries.append({"q": f'in:sent newer_than:{window}d'})
+                queries.append({"q": f"in:sent newer_than:{window}d"})
         for name in cfg.get("include_labels", []):
             lid = labels.find(name)
             if lid:
@@ -508,6 +549,118 @@ def send_with_verify(svc, tid, msg, me, labels, cfg, pre_last_ts, pre_msg_count,
             raise second_err
 
 
+def build_draft_map(svc):
+    """Return a dict mapping threadId -> draft_id for all drafts in the mailbox.
+
+    Fetches all pages of drafts().list(), then retrieves each draft's threadId
+    using format='minimal' (which reliably populates message.threadId).
+    """
+    draft_ids = []
+    page_token = None
+    while True:
+        kwargs = {"userId": "me", "maxResults": 500}
+        if page_token:
+            kwargs["pageToken"] = page_token
+        result = svc.users().drafts().list(**kwargs).execute()
+        for d in result.get("drafts", []):
+            draft_ids.append(d["id"])
+        page_token = result.get("nextPageToken")
+        if not page_token:
+            break
+
+    thread_to_draft = {}
+    for draft_id in draft_ids:
+        try:
+            detail = svc.users().drafts().get(
+                userId="me", id=draft_id, format="minimal").execute()
+            tid = detail.get("message", {}).get("threadId")
+            if tid and tid not in thread_to_draft:
+                thread_to_draft[tid] = draft_id
+        except Exception:
+            continue
+    return thread_to_draft
+
+
+def send_drafts_mode(svc, state, cfg, state_file, trial, sleep_fn, time_fn, now_ts, labels=None):
+    """Send existing Gmail drafts for pending threads.
+
+    If state has threads with pending_ts, those are used (oldest first).
+    If state has no pending entries (e.g. cleared by a failed run), falls back
+    to sending every draft currently in the Gmail drafts folder directly.
+
+    trial > 0  — send only the first *trial* drafts then stop (for testing).
+    trial == 0 — send all.
+
+    Between each send, waits a random interval drawn from scheduled_gap_seconds.
+    State is updated after every send.
+    """
+    gap_range = cfg.get("scheduled_gap_seconds", cfg.get("jitter_seconds", [20, 30]))
+
+    # Collect threads that the bot believes have an outstanding draft.
+    pending_from_state = [
+        (tid, entry)
+        for tid, entry in state["threads"].items()
+        if entry.get("pending_ts") and not entry.get("stopped")
+    ]
+    pending_from_state.sort(key=lambda x: x[1]["pending_ts"])
+
+    print("[send-drafts] Building draft map from Gmail...")
+    draft_map = build_draft_map(svc)
+    print(f"[send-drafts] Found {len(draft_map)} draft(s) in Gmail.")
+
+    if pending_from_state:
+        # Normal path: state knows about these drafts.
+        work = [(tid, entry, draft_map.get(tid)) for tid, entry in pending_from_state]
+        total = len(work)
+        source = "state"
+    else:
+        # Fallback: state was cleared but Gmail still has drafts — send them all.
+        print("[send-drafts] No pending entries in state; sending all drafts found in Gmail.")
+        work = [(tid, state["threads"].get(tid, {}), draft_id)
+                for tid, draft_id in draft_map.items()]
+        total = len(work)
+        source = "gmail"
+
+    limit = trial if trial > 0 else total
+    print(f"[send-drafts] {total} draft(s) to send (source: {source}); "
+          f"{'sending first ' + str(limit) if trial > 0 else 'sending all'}.")
+
+    sent = 0
+    for tid, entry, draft_id in work:
+        if sent >= limit:
+            print(f"[send-drafts] Trial limit of {limit} reached. "
+                  f"Run again without --trial (or with a higher value) to send the rest.")
+            break
+
+        if draft_id is None:
+            print(f"[send-drafts] No draft found in Gmail for thread {tid} — clearing pending_ts.")
+            entry.pop("pending_ts", None)
+            state["threads"][tid] = entry
+            save_state(state, state_file)
+            continue
+
+        try:
+            svc.users().drafts().send(userId="me", body={"id": draft_id}).execute()
+        except Exception as e:
+            print(f"[send-drafts] ERROR sending draft {draft_id} (thread {tid}): {e} — skipping.")
+            continue
+
+        entry["count"] = entry.get("count", 0) + 1
+        entry["last_sent_ts"] = time_fn()
+        entry.pop("pending_ts", None)
+        state["threads"][tid] = entry
+        save_state(state, state_file)
+        sent += 1
+        print(f"[send-drafts] Sent {sent}/{limit} — thread {tid}")
+
+        if sent < limit:
+            gap = random.uniform(*gap_range)
+            print(f"[send-drafts] Waiting {gap:.0f}s before next send...")
+            sleep_fn(gap)
+
+    print(f"[send-drafts] Done. {sent} draft(s) sent.")
+
+
 def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
     # Make progress visible immediately when stdout is piped (cron, `| head`, etc.).
     try:
@@ -516,12 +669,14 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
         pass
 
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["dry", "draft", "send", "auto"], default="dry")
+    ap.add_argument("--mode", choices=["dry", "draft", "send", "auto", "send-drafts"], default="dry")
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--force-weekend", action="store_true")
     ap.add_argument("--only", help="Filter by recipient email address for testing (e.g. --only recruiter@example.com)")
     ap.add_argument("--force-gap", action="store_true", help="Bypass the 3-day gap for immediate testing")
     ap.add_argument("--limit", type=int, default=0, help="Max follow-ups to send this run (overrides config). 0 = use config value.")
+    ap.add_argument("--trial", type=int, default=0, help="With --mode send-drafts: send only the first N drafts as a test. 0 = send all.")
+    ap.add_argument("--reset-daily-cap", action="store_true", help="Clear today's send count in state.json (use after deleting drafts/sent emails so the cap does not block the next run).")
     args = ap.parse_args(cli_args) if cli_args is not None else ap.parse_args()
 
     if config is None:
@@ -538,7 +693,7 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
     if args.preview:
         return preview(cfg, tpl, overrides)
 
-    if svc is None and args.mode != "dry":
+    if svc is None and args.mode not in ("dry",):
         if not cfg.get("my_name", "").strip() or cfg.get("my_name", "").strip() == "Your Name":
             return print("[ERROR] Set MY_NAME in .env (or my_name in config.json) before drafting or sending.")
 
@@ -556,7 +711,7 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
         return print("Weekend: skipping (use --force-weekend to override).")
 
     lock = None
-    if svc is None and args.mode != "dry":
+    if svc is None and args.mode not in ("dry",):
         lock = RunLock()
         if not lock.acquire():
             return print("[ERROR] Another instance of followup.py is already running. Exiting to avoid duplicate emails.")
@@ -569,9 +724,24 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
                 return print(f"[ERROR] Could not connect to Gmail: {e}")
         labels = Labels(svc)
         me = svc.users().getProfile(userId="me").execute()["emailAddress"].lower()
-        active_id = labels.get_or_create(cfg["active_label"])
         state = load_state(state_file)
         prune_state(state, now_ts=now.timestamp())   # keep state.json lean: drop stopped threads older than 90 days
+
+        # --- send-drafts mode: send existing Gmail drafts for all pending threads ---
+        if args.mode == "send-drafts":
+            send_drafts_mode(
+                svc=svc,
+                state=state,
+                cfg=cfg,
+                state_file=state_file,
+                trial=args.trial,
+                sleep_fn=sleep_fn,
+                time_fn=time_fn,
+                now_ts=now.timestamp(),
+                labels=labels,
+            )
+            return
+
         done_this_run = 0
 
         today_str = now.strftime("%Y-%m-%d")
@@ -580,11 +750,43 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
         daily_cap = cfg.get("max_emails_per_day", cfg.get("max_emails_per_run", 15))
         per_run_cap = args.limit if args.limit > 0 else cfg.get("max_emails_per_run", daily_cap)
 
+        if getattr(args, "reset_daily_cap", False):
+            if today_str in daily_sends:
+                old = daily_sends.pop(today_str)
+                save_state(state, state_file)
+                print(f"[info] Daily cap for {today_str} reset (was {old}). You can now run --mode draft/send normally.")
+            else:
+                print(f"[info] No send count found for {today_str} — nothing to reset.")
+            return
+
         if args.mode != "dry" and sent_today >= daily_cap:
             return print(f"Daily limit of {daily_cap} follow-ups already reached for today ({today_str}). Remaining backlog threads will wait for tomorrow.")
 
         tids = candidate_ids(svc, labels, cfg, state, only=args.only)
         decide_cfg = dict(cfg, gap_days_min=0, gap_days_max=0) if args.force_gap else cfg
+
+        # In mutating modes, build a real Gmail draft map first so we can clear
+        # pending_ts flags for threads whose drafts were deleted manually.  Without
+        # this the scan loop sees has_draft=False but entry["pending_ts"] still set,
+        # and in send mode the pre-send re-fetch sees has_draft=False too — but the
+        # original scan already marked the thread as "waiting for review" and skipped
+        # it.  Clearing stale pending_ts before the scan ensures those threads are
+        # treated as fresh candidates.
+        draft_map: dict = {}
+        if args.mode != "dry":
+            print("[info] Building draft map from Gmail...")
+            draft_map = build_draft_map(svc)
+            print(f"[info] Found {len(draft_map)} draft(s) in Gmail.")
+            stale = 0
+            for _tid, _entry in list(state["threads"].items()):
+                if _entry.get("pending_ts") and not _entry.get("stopped") and _tid not in draft_map:
+                    _entry.pop("pending_ts", None)
+                    state["threads"][_tid] = _entry
+                    stale += 1
+            if stale:
+                print(f"[info] Cleared stale pending_ts for {stale} thread(s) whose drafts no longer exist in Gmail.")
+                save_state(state, state_file)
+
         scanned = []
         tid_list = list(tids)
         total_tids = len(tid_list)
@@ -600,6 +802,13 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
                 continue
             info, has_draft = summarize(thread, labels, me, cfg)
             if info is None:
+                # Thread has no sent messages (draft-only or all messages trashed).
+                # If we have a pending_ts for it, the draft was deleted without sending — clear the flag.
+                entry = state["threads"].get(tid, {})
+                if entry.get("pending_ts"):
+                    entry.pop("pending_ts", None)
+                    state["threads"][tid] = entry
+                    save_state(state, state_file)
                 continue
             if args.only:
                 target_norm = args.only.lower().replace(".", "").strip()
@@ -653,7 +862,11 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
             if tid in dedup_overrides:
                 print(f"[{d['action']}: {d['reason']}] {label}")
                 continue
-            if has_draft:                              # a draft is waiting for your review
+            # Use draft_map (pre-fetched from Gmail) as the authoritative source when
+            # available.  summarize() reads from cached thread metadata which may lag
+            # behind actual Gmail state; draft_map was fetched right before the scan.
+            actual_has_draft = (draft_map[tid] is not None) if (draft_map and tid in draft_map) else has_draft
+            if actual_has_draft:                       # a draft is waiting for your review
                 print(f"[waiting for you to review draft] {label}")
                 continue
             if d["action"] != "followup":
@@ -668,6 +881,21 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
 
         verify_wait = cfg.get("send_verify_wait_seconds", 5)
         sent_recipients_this_run = set()
+        # Seed replied_domains_this_run from threads that already have a human reply
+        # (deduplicate_threads handles cross-thread suppression in overrides, but we
+        # also carry this forward through the candidates loop for threads that weren't
+        # caught by dedup — e.g. a thread that was just barely eligible).
+        replied_domains_this_run = set()
+        for rec in scanned:
+            if rec["info"].get("has_reply"):
+                for addr in rec["info"].get("recipients", []):
+                    d = _company_domain(addr.lower())
+                    if d:
+                        replied_domains_this_run.add(d)
+                for addr in rec["info"].get("repliers", []):
+                    d = _company_domain(addr.lower())
+                    if d:
+                        replied_domains_this_run.add(d)
 
         for scan_last_ts, scan_msg_count, tid, thread, info, entry, d in candidates:
             # Dry runs preview the full backlog; caps only apply when drafting/sending.
@@ -686,6 +914,14 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
             recips = [r.lower() for r in info.get("recipients", []) if r]
             if any(r in sent_recipients_this_run for r in recips):
                 print(f"[skip: duplicate recipient already processed this run] {label}")
+                continue
+            # Same-company suppression within this run: if a recruiter at this domain
+            # already replied (detected during this run's scan), skip other threads to that company.
+            recip_domains_now = [_company_domain(r) for r in recips]
+            recip_domains_now = [d for d in recip_domains_now if d]
+            if recip_domains_now and any(d in replied_domains_this_run for d in recip_domains_now) \
+                    and not continues_after_reply(info, cfg):
+                print(f"[skip: someone at this company already replied this run] {label}")
                 continue
 
             # For mutating modes, re-fetch this thread right before acting so we never
@@ -760,17 +996,16 @@ def main(cli_args=None, svc=None, clock=None, state_file=None, config=None):
                 continue
             sent_recipients_this_run.update(recips)
             state["threads"][tid] = entry
-            try:
-                svc.users().threads().modify(
-                    userId="me", id=tid, body={"addLabelIds": [active_id]}).execute()
-            except Exception as e:
-                # Label apply failure is non-fatal: email was already sent/drafted.
-                print(f"[warning] Could not apply active label to '{label}': {e}")
             daily_sends[today_str] = daily_sends.get(today_str, 0) + 1
             save_state(state, state_file)
             done_this_run += 1
             if action == "send":
-                sleep_fn(random.uniform(*cfg["jitter_seconds"]))
+                # scheduled_gap_seconds: deliberate inter-send pause (default 2–3 min).
+                # Falls back to jitter_seconds for configs that have not been updated yet.
+                gap_range = cfg.get("scheduled_gap_seconds", cfg.get("jitter_seconds", [120, 180]))
+                gap = random.uniform(*gap_range)
+                print(f"    [scheduler] waiting {gap:.0f}s before next send...")
+                sleep_fn(gap)
 
         save_state(state, state_file)
         print(f"Done. {done_this_run} follow-up(s) processed.")

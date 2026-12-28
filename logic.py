@@ -102,9 +102,44 @@ def _is_relevant_thread(info, entry, cfg):
     return False
 
 
+_SHARED_DOMAINS = frozenset({
+    "gmail.com", "googlemail.com", "yahoo.com", "yahoo.co.uk", "ymail.com",
+    "outlook.com", "hotmail.com", "hotmail.co.uk", "live.com", "msn.com",
+    "icloud.com", "me.com", "mac.com", "aol.com", "protonmail.com",
+    "proton.me", "pm.me", "zoho.com", "tutanota.com", "fastmail.com",
+    "gmx.com", "gmx.net", "gmx.de", "web.de", "mail.com",
+})
+
+
+def _email_domain(addr):
+    """Return the domain portion of an email address (lowercase), or '' if malformed."""
+    if "@" not in addr:
+        return ""
+    domain = addr.rsplit("@", 1)[1].strip().lower()
+    # Strip subdomains like mail.company.com -> company.com so that
+    # careers@mail.acme.com and bob@acme.com are treated as the same company.
+    parts = domain.split(".")
+    if len(parts) >= 2:
+        domain = ".".join(parts[-2:])
+    return domain
+
+
+def _company_domain(addr):
+    """Return domain only when it identifies a specific company (not a shared provider)."""
+    d = _email_domain(addr)
+    if not d or d in _SHARED_DOMAINS:
+        return None
+    return d
+
+
 def deduplicate_threads(records, cfg, state=None):
     """Keep at most one active thread per recipient email (the newest), and block recipients
     who already replied on another thread or have an excluded/bounced thread.
+
+    Same-domain rule: if anyone at a company domain has replied (or bounced),
+    all other threads to that same company domain are also blocked.  Shared
+    email providers (gmail.com, outlook.com, etc.) are excluded from this rule
+    because a reply from jobs@gmail.com should not block bob@gmail.com.
 
     records: list of dicts with keys: tid, info, entry, decision, has_draft
     Returns dict mapping tid -> override {"action": "stop"|"skip", "reason": ..., ...}
@@ -113,15 +148,32 @@ def deduplicate_threads(records, cfg, state=None):
     state_threads = (state or {}).get("threads", {})
     replied_emails = set()
     blocked_emails = set()
+    replied_domains = set()   # company domains where someone replied
+    blocked_domains = set()   # company domains that bounced / are excluded
 
     for entry in state_threads.values():
         if entry.get("stopped"):
             reason = entry.get("stopped_reason")
             if reason == "reply":
-                replied_emails.update(a.lower() for a in entry.get("recipients", []) if a)
-                replied_emails.update(a.lower() for a in entry.get("repliers", []) if a)
+                for a in entry.get("recipients", []):
+                    if a:
+                        replied_emails.add(a.lower())
+                        d = _company_domain(a)
+                        if d:
+                            replied_domains.add(d)
+                for a in entry.get("repliers", []):
+                    if a:
+                        replied_emails.add(a.lower())
+                        d = _company_domain(a)
+                        if d:
+                            replied_domains.add(d)
             elif reason == "bounce":
-                blocked_emails.update(a.lower() for a in entry.get("recipients", []) if a)
+                for a in entry.get("recipients", []):
+                    if a:
+                        blocked_emails.add(a.lower())
+                        d = _company_domain(a)
+                        if d:
+                            blocked_domains.add(d)
 
     blocked_labels = list(cfg.get("excluded_labels", [])) + [cfg.get("stop_label", "")]
     active = []
@@ -137,13 +189,26 @@ def deduplicate_threads(records, cfg, state=None):
         if info.get("has_reply"):
             # A reply still retires cold threads to this person. The warm-lead
             # thread itself stays eligible.
-            replied_emails.update(recips)
-            replied_emails.update(a.lower() for a in info.get("repliers", []) if a)
+            for a in recips:
+                replied_emails.add(a)
+                d = _company_domain(a)
+                if d:
+                    replied_domains.add(d)
+            for a in info.get("repliers", []):
+                if a:
+                    replied_emails.add(a.lower())
+                    d = _company_domain(a)
+                    if d:
+                        replied_domains.add(d)
             if not warm:
                 continue
 
         if info.get("bounced") or _matches_any(info.get("user_labels", []), blocked_labels):
-            blocked_emails.update(recips)
+            for a in recips:
+                blocked_emails.add(a)
+                d = _company_domain(a)
+                if d:
+                    blocked_domains.add(d)
             continue
 
         if entry.get("stopped"):
@@ -162,16 +227,30 @@ def deduplicate_threads(records, cfg, state=None):
         recips = [a.lower() for a in rec["info"].get("recipients", []) if a]
         if not recips:
             continue
+
+        recip_domains = [_company_domain(a) for a in recips]
+        recip_domains = [d for d in recip_domains if d]
+
         if any(a in replied_emails for a in recips) and not continues_after_reply(rec["info"], cfg):
             overrides[tid] = {
                 "action": "stop",
                 "reason": "recipient already replied on another thread",
                 "stopped_reason": "reply",
             }
+        elif any(d in replied_domains for d in recip_domains) and not continues_after_reply(rec["info"], cfg):
+            overrides[tid] = {
+                "action": "skip",
+                "reason": "someone at this company already replied on another thread",
+            }
         elif any(a in blocked_emails for a in recips):
             overrides[tid] = {
                 "action": "skip",
                 "reason": "recipient has an excluded or bounced thread",
+            }
+        elif any(d in blocked_domains for d in recip_domains):
+            overrides[tid] = {
+                "action": "skip",
+                "reason": "this company domain has a bounced or excluded thread",
             }
         elif any(a in claimed_emails for a in recips):
             overrides[tid] = {

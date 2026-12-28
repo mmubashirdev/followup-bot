@@ -116,6 +116,8 @@ Use it to inspect which threads would be selected.
 | `python followup.py --mode draft` | Create Gmail drafts for eligible follow-ups. |
 | `python followup.py --mode auto` | Draft the first `trial_drafts` follow-ups (5 by default), then send later ones automatically. |
 | `python followup.py --mode send` | Send eligible follow-ups immediately. |
+| `python followup.py --mode send-drafts --trial 5` | Send the 5 oldest existing Gmail drafts as a test, with a 2–3 minute gap between each. |
+| `python followup.py --mode send-drafts` | Send all existing Gmail drafts for pending threads, with a 2–3 minute gap between each. |
 | `python followup.py --preview` | Print example messages and all configured wording variants. |
 
 **Recommended first use:** run the dry mode, then `--mode draft`; inspect and
@@ -204,7 +206,7 @@ Edit [`config.json`](config.json) to change the defaults.
 | `max_emails_per_day` | `75` | Daily processing cap for mutating modes. |
 | `max_emails_per_run` | `75` | Per-run processing cap; `--limit` can override it. |
 | `skip_weekends` | `true` | Skip runs on weekends unless overridden. |
-| `jitter_seconds` | `[30, 75]` | Random pause range between sends. |
+| `scheduled_gap_seconds` | `[20, 30]` | Random pause range (seconds) between consecutive sends; keeps Gmail from seeing a burst of outgoing messages. Defaults to 20–30 seconds (~25–37 min for 75 emails). |
 
 `.env` supports `MY_NAME`, `MY_TITLE`, `MY_LINK`, `MY_PHONE`, and `CLOSING`
 overrides, optional daily-limit overrides, and optional paths for the OAuth

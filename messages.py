@@ -12,6 +12,11 @@ GENERIC = {
     "mail", "noreply", "humanresources", "human", "resources", "careersteam", "sales",
     "service", "services", "help", "enquiries", "inquiries", "general", "recruit",
     "vacancies", "vacancy", "employment", "work", "workforce", "acquisition", "global",
+    # additional role/inbox terms that could slip through as names
+    "ops", "operations", "notifications", "no-reply", "donotreply",
+    "postmaster", "mailer", "daemon", "alerts", "updates", "news",
+    "newsletter", "marketing", "partnerships", "partner", "business", "enterprise",
+    "growth", "outreach", "connect", "hi", "hey", "dear", "greetings",
 }
 
 
@@ -87,6 +92,10 @@ def validate(plain, closing=None):
     lines = plain.split("\n")
     if not re.fullmatch(r"(Hi [A-Z][A-Za-z'\-]+|Hello),", lines[0]):
         return False, f"bad greeting: {lines[0]!r}"
+    # Extra guard: reject if the name in "Hi <Name>," is a generic mailbox word.
+    hi_match = re.match(r"Hi ([A-Za-z'\-]+),", lines[0])
+    if hi_match and hi_match.group(1).lower() in GENERIC:
+        return False, f"greeting contains a generic mailbox name: {lines[0]!r}"
     if lines[1] != "" or not lines[2].strip():
         return False, "missing body line"
     allowed_closings = {"Best,", "Best regards,", "Best regards", "Regards,"}

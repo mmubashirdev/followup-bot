@@ -523,8 +523,19 @@ def generate_report(dummy_threads, fake_gmail, events, daily_logs, final_state, 
 
     report_content = "\n".join(lines)
     full_output_path = os.path.join(ROOT, output_path)
-    with open(full_output_path, "w", encoding="utf-8") as f:
-        f.write(report_content)
+    # Write with owner-only permissions (0600).  The report may contain recipient
+    # addresses and message text from simulated follow-up emails.
+    try:
+        fd = os.open(full_output_path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(report_content)
+    except OSError:
+        with open(full_output_path, "w", encoding="utf-8") as f:
+            f.write(report_content)
+    try:
+        os.chmod(full_output_path, 0o600)
+    except OSError:
+        pass
     print(f"\nReport successfully saved to {full_output_path}")
 
 

@@ -10,20 +10,38 @@
   "unlabeled_keywords": ["application", "apply", "applying", "resume", "cv"],
   "max_recipients": 3,
 
-  "excluded_labels": ["interviews", "interview", "scheduled", "rejections", "rejection", "dead", "future"],
+  "excluded_labels": [
+    "interview",
+    "schedule",
+    "pending",
+    "rejection",
+    "dead",
+    "future",
+    "lead dead",
+    "lead discarded",
+    "lead scheduled",
+    "lead matured",
+    "test assessment",
+    "other",
+    "cross",
+    "jd in mail"
+  ],
   "continue_after_reply_labels": ["warm leads", "warm lead"],
   "stop_label": "followup-stop",
-  "active_label": "followup-active",
 
-  "gap_days_min": 3,
-  "gap_days_max": 4,
-  "start_lookback_days": 90,
-  "search_window_days": 90,
+  "gap_days_min": 2,
+  "gap_days_max": 3,
+  "start_lookback_days": 180,
+  "search_window_days": 180,
   "max_cycles": 0,
 
   "trial_drafts": 5,
-  "max_emails_per_day": 75,
-  "max_emails_per_run": 75,
+
+  "max_emails_per_day": 150,
+  "max_emails_per_run": 150,
+
   "skip_weekends": true,
-  "jitter_seconds": [30, 75]
+
+  "_note_scheduling": "scheduled_gap_seconds controls the pause between consecutive sends. 30-40 seconds means ~90-120 emails/hour max (well under Gmail's sending threshold). At 150/day split across two runs (morning + afternoon) that is 75 per run, each run taking ~45-60 min.",
+  "scheduled_gap_seconds": [30, 40]
 }

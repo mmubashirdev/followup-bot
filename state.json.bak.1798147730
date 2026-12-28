@@ -1,0 +1,3386 @@
+{
+  "meta": {
+    "drafts_created": 608,
+    "daily_sends": {
+      "2026-11-26": 9,
+      "2026-12-02": 75,
+      "2026-12-15": 75,
+      "2026-12-22": 112,
+      "2026-12-24": 42
+    }
+  },
+  "threads": {
+    "1a17da4cfd84fd4c": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "recipients": [
+        "careers@cyrolo.com"
+      ]
+    },
+    "1a1d6a97af67758f": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "bryan@bigleapweb.com"
+      ]
+    },
+    "1a218235dbeac9f8": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "hello@qrforj.example"
+      ]
+    },
+    "1a1e57a3876a7f8f": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "contact@hanodecor.com"
+      ]
+    },
+    "1a1602d7979c461f": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "jobs@cvat.ai"
+      ]
+    },
+    "1a20f7ee21d07b80": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@premedice.com"
+      ]
+    },
+    "1a16ac15b366ba11": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "reply",
+      "recipients": [
+        "wilmer.martensson@itera.com"
+      ],
+      "repliers": [
+        "wilmer.martensson@itera.com"
+      ]
+    },
+    "1a193a16935bbc5d": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@endtara.com"
+      ]
+    },
+    "1a17e192fe301f13": {
+      "recipients": [
+        "hiring@kissohq.com"
+      ],
+      "repliers": [
+        "mistourath@kissohq.com"
+      ],
+      "used": [
+        "0:3:1",
+        "1:5:2",
+        "1:0:1"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049730.7045925,
+      "holiday_sent": true
+    },
+    "1a19cf13f2f1472e": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "yuliya@cvat.ai"
+      ]
+    },
+    "1a18dfa92cd495eb": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@hopsule.com",
+        "burak.deeniz@gmail.com"
+      ]
+    },
+    "1a16575a0fca9484": {
+      "stopped": true
+    },
+    "1a17f48bee344903": {
+      "stopped": true
+    },
+    "1a1ea9580139b24e": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@techcelest.com"
+      ]
+    },
+    "1a17ddbeefc137ee": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "recipients": [
+        "careers@dealcross.net"
+      ]
+    },
+    "1a20e5d47da1721c": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@webblio.co"
+      ]
+    },
+    "1a1efce6f9077747": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "reply",
+      "recipients": [
+        "kate@n32.dev"
+      ],
+      "repliers": [
+        "kate@n32.dev"
+      ]
+    },
+    "1a174ba6c71340b2": {
+      "stopped": true
+    },
+    "1a1d147ded9ace00": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "hello@rokker.co.uk"
+      ]
+    },
+    "1a17e398ae86eacd": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "reply",
+      "recipients": [
+        "info@ahos.xyz"
+      ],
+      "repliers": [
+        "info@ahos.xyz"
+      ]
+    },
+    "1a17f27c4ba86780": {
+      "stopped": true
+    },
+    "1a15fa10431ba0cf": {
+      "used": [
+        "0:2:0",
+        "1:7:4"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a15fad90c836d96": {
+      "used": [
+        "0:3:4",
+        "1:8:0"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a15fe0da9893cee": {
+      "used": [
+        "0:5:0",
+        "1:3:0"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a165311855f33e4": {
+      "used": [
+        "0:5:5",
+        "1:2:4"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a165392c81e410f": {
+      "used": [
+        "0:0:4",
+        "1:1:3"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a1653b98f705f8f": {
+      "used": [
+        "0:2:1",
+        "1:1:2"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a1654112acc0710": {
+      "used": [
+        "0:1:2",
+        "1:7:2"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049517.5903292
+    },
+    "1a16548fe423279e": {
+      "used": [
+        "0:5:3",
+        "1:0:1"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a1655cdcb3864b3": {
+      "used": [
+        "0:4:3",
+        "1:0:4"
+      ],
+      "count": 1,
+      "holiday_sent": true
+    },
+    "1a22e7c8a808288d": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "reply",
+      "recipients": [
+        "aethylglobal@gmail.com"
+      ],
+      "repliers": [
+        "aethylglobal@gmail.com"
+      ]
+    },
+    "1a21e6d9f78132ee": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "hello@evsora.com"
+      ]
+    },
+    "1a21e6b6da5aa454": {
+      "stopped": true,
+      "stopped_ts": 1796117566.889668,
+      "stopped_reason": "reply",
+      "recipients": [
+        "careers@avelor.dev"
+      ],
+      "repliers": [
+        "yulia.ivanova@avelor.dev"
+      ]
+    },
+    "1a1658dc80f9b695": {
+      "used": [
+        "0:4:1",
+        "1:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249346.4846966,
+      "holiday_sent": true
+    },
+    "1a16a9a78d22ff7e": {
+      "used": [
+        "0:5:5",
+        "1:3:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249331.7252011,
+      "holiday_sent": true
+    },
+    "1a16ab76739d2593": {
+      "used": [
+        "0:3:5",
+        "1:1:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249319.536156,
+      "holiday_sent": true
+    },
+    "1a16ad031063d9eb": {
+      "used": [
+        "0:1:2",
+        "1:5:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249306.1884527,
+      "holiday_sent": true
+    },
+    "1a178e0f3da733a7": {
+      "used": [
+        "0:2:2",
+        "1:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249297.1828053,
+      "holiday_sent": true
+    },
+    "1a17c6e7396be4ba": {
+      "used": [
+        "0:1:3",
+        "1:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249289.980063,
+      "holiday_sent": true
+    },
+    "1a17c89552784d20": {
+      "used": [
+        "0:1:3",
+        "1:6:5"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049762.3585534
+    },
+    "1a17dd7c4ee2f111": {
+      "used": [
+        "0:3:2",
+        "1:5:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249269.7169418,
+      "holiday_sent": true
+    },
+    "1a17e3187f4a349a": {
+      "used": [
+        "0:3:2",
+        "1:0:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249262.1165118,
+      "holiday_sent": true
+    },
+    "1a17e3688250ff3b": {
+      "used": [
+        "0:0:3",
+        "1:8:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249249.4146543,
+      "holiday_sent": true
+    },
+    "1a17ebfccde54b4a": {
+      "used": [
+        "0:5:3",
+        "1:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249239.1138163,
+      "holiday_sent": true
+    },
+    "1a17f4e180600a7a": {
+      "used": [
+        "0:3:4",
+        "1:5:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249223.619662,
+      "holiday_sent": true
+    },
+    "1a17f53c45944a55": {
+      "used": [
+        "0:0:0",
+        "0:0:2",
+        "0:0:1",
+        "0:7:0"
+      ],
+      "pending_ts": 1798124321.8907049
+    },
+    "1a17f779949c28fa": {
+      "used": [
+        "0:4:1",
+        "1:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249212.7906249,
+      "holiday_sent": true
+    },
+    "1a182ee0466346b7": {
+      "used": [
+        "0:1:5",
+        "1:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249200.6799133,
+      "holiday_sent": true
+    },
+    "1a18322dc9d3c3f8": {
+      "used": [
+        "0:1:5",
+        "1:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249192.4252548,
+      "holiday_sent": true
+    },
+    "1a183318e29e1f0d": {
+      "used": [
+        "0:5:4",
+        "1:3:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249182.1897454,
+      "holiday_sent": true
+    },
+    "1a18333c18633ff6": {
+      "used": [
+        "0:2:3",
+        "1:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249171.4276083,
+      "holiday_sent": true
+    },
+    "1a1835165b5918bb": {
+      "used": [
+        "0:5:4",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249156.3873339,
+      "holiday_sent": true
+    },
+    "1a183b7c2d529043": {
+      "used": [
+        "0:5:3",
+        "1:5:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249145.7596734,
+      "holiday_sent": true
+    },
+    "1a183eeb77f7dba2": {
+      "used": [
+        "0:2:0",
+        "1:2:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249130.6516173,
+      "holiday_sent": true
+    },
+    "1a18494a56d81ff4": {
+      "used": [
+        "0:1:1",
+        "1:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249124.6366193,
+      "holiday_sent": true
+    },
+    "1a184c6bf1c5b10f": {
+      "used": [
+        "0:3:5",
+        "1:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249117.3236413,
+      "holiday_sent": true
+    },
+    "1a1863f24b24ae5a": {
+      "used": [
+        "0:4:2",
+        "1:0:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249103.6475976,
+      "holiday_sent": true
+    },
+    "1a188ab430e9fd55": {
+      "used": [
+        "0:5:4",
+        "1:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249092.4347184,
+      "holiday_sent": true
+    },
+    "1a1898ca8c34997e": {
+      "used": [
+        "0:1:1",
+        "1:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249079.1815815,
+      "holiday_sent": true
+    },
+    "1a189a3f41d2033a": {
+      "used": [
+        "0:0:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249070.0090454
+    },
+    "1a18ecbcf8b8361f": {
+      "used": [
+        "0:5:2",
+        "1:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249062.491108,
+      "holiday_sent": true
+    },
+    "1a19cd28165bc2a4": {
+      "used": [
+        "0:5:2",
+        "1:5:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249052.6725955,
+      "holiday_sent": true
+    },
+    "1a19d0a5788afb55": {
+      "used": [
+        "0:2:2",
+        "1:4:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249043.5537808,
+      "holiday_sent": true
+    },
+    "1a19e17e71d20270": {
+      "used": [
+        "0:1:3",
+        "1:4:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249033.8697221,
+      "holiday_sent": true
+    },
+    "1a1a2620083f0ad2": {
+      "used": [
+        "0:4:1",
+        "1:0:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249022.030976,
+      "holiday_sent": true
+    },
+    "1a1a28beec119a18": {
+      "used": [
+        "0:3:5",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249012.6050327,
+      "holiday_sent": true
+    },
+    "1a1a2a16c389633f": {
+      "used": [
+        "0:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796249001.7360435
+    },
+    "1a1a2b99f0648e09": {
+      "used": [
+        "0:4:4",
+        "1:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248989.0610714,
+      "holiday_sent": true
+    },
+    "1a1a826817681820": {
+      "used": [
+        "0:2:5",
+        "1:4:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248977.1839843,
+      "holiday_sent": true
+    },
+    "1a1a85b089b30af8": {
+      "used": [
+        "0:2:0",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248965.5906281,
+      "holiday_sent": true
+    },
+    "1a1adda0df46dcbd": {
+      "used": [
+        "0:3:0",
+        "1:5:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248955.4211745,
+      "holiday_sent": true
+    },
+    "1a1b2b1e0fbda1d5": {
+      "used": [
+        "0:5:5",
+        "1:0:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248945.4016623,
+      "holiday_sent": true
+    },
+    "1a1c6f09a8c1384f": {
+      "used": [
+        "0:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248938.2372088
+    },
+    "1a1cb7034e4ed0eb": {
+      "used": [
+        "0:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248931.923973
+    },
+    "1a1cb759a416d3b0": {
+      "used": [
+        "0:1:3",
+        "1:2:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248920.9624796,
+      "holiday_sent": true
+    },
+    "1a1cb78f8c1c6728": {
+      "used": [
+        "0:0:0",
+        "1:6:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248911.7670195,
+      "holiday_sent": true
+    },
+    "1a1cb92d3cd300dc": {
+      "used": [
+        "0:3:0",
+        "1:8:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248906.0527518,
+      "holiday_sent": true
+    },
+    "1a1cb8f3b2c6e74d": {
+      "used": [
+        "0:5:5",
+        "1:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248896.6356997,
+      "holiday_sent": true
+    },
+    "1a1cb9ae91ec2ebc": {
+      "used": [
+        "0:2:1",
+        "1:4:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248881.9093683,
+      "holiday_sent": true
+    },
+    "1a1cbeadb0d41af9": {
+      "used": [
+        "0:3:5",
+        "1:0:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248867.5976484,
+      "holiday_sent": true
+    },
+    "1a1cc1df75ca3d13": {
+      "used": [
+        "0:3:2",
+        "1:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248856.6195211,
+      "holiday_sent": true
+    },
+    "1a1cc20d1f0b5c31": {
+      "used": [
+        "0:0:5",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248840.958132,
+      "holiday_sent": true
+    },
+    "1a1cc2d37edcbea3": {
+      "used": [
+        "0:3:5",
+        "1:1:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248828.0064359,
+      "holiday_sent": true
+    },
+    "1a1cc416bbc0b0ea": {
+      "used": [
+        "0:4:3",
+        "1:4:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248814.2637434,
+      "holiday_sent": true
+    },
+    "1a1d14a194afbc1f": {
+      "used": [
+        "0:5:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248768.4357135
+    },
+    "1a1d151d58758339": {
+      "used": [
+        "0:5:1",
+        "1:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248755.267254,
+      "holiday_sent": true
+    },
+    "1a1d0dc81abe8fa3": {
+      "used": [
+        "0:5:4",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248744.3800843,
+      "holiday_sent": true
+    },
+    "1a1d16c53b45730a": {
+      "used": [
+        "0:5:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248731.2861085
+    },
+    "1a1d17bf2628b65a": {
+      "used": [
+        "0:1:0",
+        "1:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248701.2274232,
+      "holiday_sent": true
+    },
+    "1a1d18c03c019c7a": {
+      "used": [
+        "0:4:5",
+        "1:3:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248684.600862,
+      "holiday_sent": true
+    },
+    "1a1d1a68e5bc4a58": {
+      "used": [
+        "0:4:3",
+        "1:8:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248668.856297,
+      "holiday_sent": true
+    },
+    "1a1d1ae953b26f16": {
+      "used": [
+        "0:0:2",
+        "1:3:1"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049695.4624183
+    },
+    "1a1d1b181efc9db8": {
+      "used": [
+        "0:3:3",
+        "1:3:5"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049660.9564588
+    },
+    "1a1d1b3318b3e251": {
+      "used": [
+        "0:0:2",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248618.310456,
+      "holiday_sent": true
+    },
+    "1a1d637ee3f35e0a": {
+      "used": [
+        "0:0:3",
+        "1:6:3"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049628.6900516
+    },
+    "1a1d63ec7f46eadf": {
+      "used": [
+        "0:1:5",
+        "1:4:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248586.5141745,
+      "holiday_sent": true
+    },
+    "1a1d67b9bf488600": {
+      "used": [
+        "0:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248568.3864872
+    },
+    "1a1d6cf06eddca45": {
+      "used": [
+        "0:3:4",
+        "1:3:0"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049590.1984417
+    },
+    "1a1e52169d46780a": {
+      "used": [
+        "0:1:5",
+        "1:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248515.6744213,
+      "holiday_sent": true
+    },
+    "1a1ea274f3f35249": {
+      "used": [
+        "0:3:3",
+        "1:8:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248493.7606285,
+      "holiday_sent": true
+    },
+    "1a1ea2c4bf495f8e": {
+      "used": [
+        "0:4:0",
+        "1:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248463.1398132,
+      "holiday_sent": true
+    },
+    "1a1ea2ccef52d518": {
+      "used": [
+        "0:2:5",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248437.4067748,
+      "holiday_sent": true
+    },
+    "1a1ea4ad5cb5712e": {
+      "used": [
+        "0:5:0",
+        "1:3:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248229.1015856,
+      "holiday_sent": true
+    },
+    "1a1ea67c2c83d1f0": {
+      "used": [
+        "0:2:5",
+        "1:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248204.73289,
+      "holiday_sent": true
+    },
+    "1a1efb2dc87dde23": {
+      "used": [
+        "0:4:4",
+        "1:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248174.4675028,
+      "holiday_sent": true
+    },
+    "1a1efd6a51d59da1": {
+      "used": [
+        "0:3:1",
+        "1:7:1",
+        "1:0:3"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049969.057513
+    },
+    "1a1efe97f5c12d48": {
+      "used": [
+        "0:0:3",
+        "1:4:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1796248129.3585372,
+      "holiday_sent": true
+    },
+    "1a266dea03c64b78": {
+      "stopped": true,
+      "stopped_ts": 1797282032.187874,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "aal-maksour@capstonetechnology.com"
+      ]
+    },
+    "1a25caf2f601e23a": {
+      "stopped": true,
+      "stopped_ts": 1797282032.187874,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "hello@atorline.com"
+      ]
+    },
+    "1a251afa9f2389db": {
+      "stopped": true,
+      "stopped_ts": 1797282032.187874,
+      "stopped_reason": "reply",
+      "recipients": [
+        "contact@crossfield.tech"
+      ],
+      "repliers": [
+        "contact@crossfield.tech"
+      ]
+    },
+    "1a25cc087e80c8de": {
+      "stopped": true,
+      "stopped_ts": 1797282032.187874,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@jadeworx.com"
+      ]
+    },
+    "1a1c71e9bd32cd68": {
+      "used": [
+        "0:6:4",
+        "1:4:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283710.6587203
+    },
+    "1a1f0006a8537b77": {
+      "used": [
+        "0:2:2",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283721.7800057
+    },
+    "1a1f0032319daa05": {
+      "used": [
+        "0:4:2",
+        "1:1:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283729.7788758
+    },
+    "1a1f004c6446fd19": {
+      "used": [
+        "0:3:4",
+        "1:0:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283741.1472387
+    },
+    "1a1f45695200cf61": {
+      "used": [
+        "0:0:5",
+        "1:1:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283755.1770654
+    },
+    "1a1f462159ddb74e": {
+      "used": [
+        "0:3:1",
+        "1:3:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283761.5230994
+    },
+    "1a1f47225836562e": {
+      "used": [
+        "0:7:3",
+        "1:1:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283776.1446545
+    },
+    "1a1f55b9bea5f52a": {
+      "used": [
+        "0:3:1",
+        "1:4:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283787.7931755
+    },
+    "1a1f5755c4bd0e78": {
+      "used": [
+        "0:8:2",
+        "1:8:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283802.2901173
+    },
+    "1a1f57f253a8d20a": {
+      "used": [
+        "0:6:1",
+        "1:8:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283810.8433754
+    },
+    "1a1f9de853c8ab69": {
+      "used": [
+        "0:2:2",
+        "1:4:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283825.068123
+    },
+    "1a1fa45d9b789c5d": {
+      "used": [
+        "0:4:1",
+        "1:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283834.0249405
+    },
+    "1a1fa62a844d050b": {
+      "used": [
+        "0:4:2",
+        "1:8:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283840.4468815
+    },
+    "1a1fa63cfe3b145c": {
+      "used": [
+        "0:6:0",
+        "1:3:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283852.1541114
+    },
+    "1a1fa66d30673c57": {
+      "used": [
+        "0:2:3",
+        "1:8:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283864.0747414
+    },
+    "1a1fa8cc1107b8a9": {
+      "used": [
+        "0:1:2",
+        "1:2:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283874.778305
+    },
+    "1a1fa8f93811800b": {
+      "used": [
+        "0:8:0",
+        "1:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283883.8279629
+    },
+    "1a1fa93a1b5e91f3": {
+      "used": [
+        "0:3:5",
+        "1:0:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283890.1322424
+    },
+    "1a1fa94b941c9536": {
+      "used": [
+        "0:3:2",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283899.8679104
+    },
+    "1a1faf20c3b26586": {
+      "used": [
+        "0:2:4",
+        "1:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283912.870693
+    },
+    "1a1fb17feae695bc": {
+      "used": [
+        "0:8:4",
+        "1:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283926.6839879
+    },
+    "1a2092e2f8be8974": {
+      "used": [
+        "0:4:4",
+        "1:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283941.9972675
+    },
+    "1a209ba95fbc6ae5": {
+      "used": [
+        "0:3:0",
+        "1:6:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283957.133995
+    },
+    "1a209be24915bb53": {
+      "used": [
+        "0:1:5",
+        "1:1:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283969.6062882
+    },
+    "1a209c13e0080a76": {
+      "used": [
+        "0:6:4",
+        "1:1:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283980.4755878
+    },
+    "1a209c13db47e906": {
+      "used": [
+        "0:3:4",
+        "1:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283988.032781
+    },
+    "1a209ce76667bbc7": {
+      "used": [
+        "0:2:4",
+        "1:2:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797283994.6442454
+    },
+    "1a209ddcc0dddbb5": {
+      "used": [
+        "0:7:2",
+        "1:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284009.536511
+    },
+    "1a209e21a0c11684": {
+      "used": [
+        "0:6:4",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284017.9410574
+    },
+    "1a209e58ddcbf7da": {
+      "used": [
+        "0:1:3",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284026.3318415
+    },
+    "1a209e9d1b70c629": {
+      "used": [
+        "0:8:3",
+        "1:2:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284037.029587
+    },
+    "1a209ecdf6e7f15e": {
+      "used": [
+        "0:6:0",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284049.5854003
+    },
+    "1a209ee72d4f1b17": {
+      "used": [
+        "0:2:5",
+        "1:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284058.0963688
+    },
+    "1a20a0e453fac850": {
+      "used": [
+        "0:3:4",
+        "1:1:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284067.0326722
+    },
+    "1a20e2db514c9bb9": {
+      "used": [
+        "0:4:4",
+        "1:8:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284077.1367772
+    },
+    "1a20e5c3f5ee4946": {
+      "used": [
+        "0:6:0",
+        "1:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284088.6936836
+    },
+    "1a20e69d7b3e74bf": {
+      "used": [
+        "0:7:1",
+        "1:6:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284103.643969
+    },
+    "1a20ea7b63845060": {
+      "used": [
+        "0:0:1",
+        "1:6:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284119.6180367
+    },
+    "1a20eed84db9b0cc": {
+      "used": [
+        "0:6:5",
+        "1:5:0",
+        "1:0:3"
+      ],
+      "count": 2,
+      "last_sent_ts": 1798049935.7407098
+    },
+    "1a20e3c7700d6eff": {
+      "used": [
+        "0:3:4",
+        "1:5:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284146.1769488
+    },
+    "1a20ef28f8d8e536": {
+      "used": [
+        "0:2:4",
+        "1:2:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284156.496032
+    },
+    "1a20f0b2d10b7b25": {
+      "used": [
+        "0:0:0",
+        "1:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284168.6604574
+    },
+    "1a20f26d0e588733": {
+      "used": [
+        "0:6:1",
+        "1:1:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284176.450442
+    },
+    "1a20f11cc45e622b": {
+      "used": [
+        "0:8:2",
+        "1:6:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284183.925614
+    },
+    "1a20f38b650f3523": {
+      "used": [
+        "0:3:3",
+        "1:4:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284191.297188
+    },
+    "1a20f74c808daf35": {
+      "used": [
+        "0:4:3",
+        "1:5:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284199.2849479
+    },
+    "1a2136ea6a0fffcb": {
+      "used": [
+        "0:4:5",
+        "1:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284208.2959888
+    },
+    "1a2139e0134495fe": {
+      "used": [
+        "0:0:4",
+        "1:3:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284220.2777076
+    },
+    "1a213a977891f4ce": {
+      "used": [
+        "0:6:5",
+        "1:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284229.4919932
+    },
+    "1a213af7d9440f02": {
+      "used": [
+        "0:0:1",
+        "1:3:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284236.4163976
+    },
+    "1a213b1eff3a1f15": {
+      "used": [
+        "0:6:4",
+        "1:8:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284243.6233797
+    },
+    "1a213b9598567827": {
+      "used": [
+        "0:2:5",
+        "1:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284258.0622313
+    },
+    "1a213bed8cb4a138": {
+      "used": [
+        "0:6:4",
+        "1:4:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284268.026971
+    },
+    "1a213c70609e076d": {
+      "used": [
+        "0:5:5",
+        "1:8:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284283.2522535
+    },
+    "1a213d960f6c3804": {
+      "used": [
+        "0:8:1",
+        "1:8:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284296.3593137
+    },
+    "1a213e4f808f555b": {
+      "used": [
+        "0:6:0",
+        "1:4:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284311.8225029
+    },
+    "1a2140187d4d4bee": {
+      "used": [
+        "0:2:0",
+        "1:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284324.32891
+    },
+    "1a2144c3117fb2b4": {
+      "used": [
+        "0:8:1",
+        "1:1:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284337.6268713
+    },
+    "1a2145c5fc50df83": {
+      "used": [
+        "0:1:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284344.226773,
+      "stopped": true,
+      "stopped_ts": 1797885235.942327,
+      "stopped_reason": "reply",
+      "recipients": [
+        "nikita@agentplace.io"
+      ],
+      "repliers": [
+        "nikita@agentplace.io"
+      ]
+    },
+    "1a2146847ee7ce73": {
+      "used": [
+        "0:8:3",
+        "1:7:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284355.0346837
+    },
+    "1a2181f62c9afae4": {
+      "used": [
+        "0:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284366.3601215
+    },
+    "1a21829fd2d53a9c": {
+      "used": [
+        "0:0:2",
+        "1:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284378.2673104
+    },
+    "1a21833aa81c78de": {
+      "used": [
+        "0:8:0",
+        "1:1:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284387.8026922
+    },
+    "1a2184975cca5893": {
+      "used": [
+        "0:1:4",
+        "1:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284401.6128097
+    },
+    "1a21876987c6c186": {
+      "used": [
+        "0:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284416.0507221
+    },
+    "1a2187f6e8bc54f4": {
+      "used": [
+        "0:7:3",
+        "1:6:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284429.6851597
+    },
+    "1a218d0f5c885623": {
+      "used": [
+        "0:4:1",
+        "1:2:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284439.9107227
+    },
+    "1a218f848dc16263": {
+      "used": [
+        "0:1:5",
+        "1:4:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284453.9719925
+    },
+    "1a219566d183248a": {
+      "used": [
+        "0:6:0",
+        "1:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284463.068712
+    },
+    "1a2195841cfb4548": {
+      "used": [
+        "0:2:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284476.3722227
+    },
+    "1a2197c303b40317": {
+      "used": [
+        "0:7:1",
+        "1:7:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284492.1486871
+    },
+    "1a219807f0bbbe80": {
+      "used": [
+        "0:1:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284507.8849134
+    },
+    "1a21983d6024508d": {
+      "used": [
+        "0:1:0",
+        "1:6:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284517.7492752
+    },
+    "1a219a8be2021858": {
+      "used": [
+        "0:1:0",
+        "1:4:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797284529.5533023
+    },
+    "1a266a0294b4c8aa": {
+      "stopped": true,
+      "stopped_ts": 1797885235.942327,
+      "stopped_reason": "reply",
+      "recipients": [
+        "jobs@taskdesk.dev"
+      ],
+      "repliers": [
+        "hiring@taskdesk.dev"
+      ]
+    },
+    "1a26059fad01c290": {
+      "stopped": true,
+      "stopped_ts": 1797885235.942327,
+      "stopped_reason": "reply",
+      "recipients": [
+        "info@serendy.ai"
+      ],
+      "repliers": [
+        "jch@serendy.ai"
+      ]
+    },
+    "1a28057a10458e5e": {
+      "stopped": true,
+      "stopped_ts": 1797885235.942327,
+      "stopped_reason": "reply",
+      "recipients": [
+        "abuse-reports@cyberyozh.com"
+      ],
+      "repliers": [
+        "abuse-reports@cyberyozh.com"
+      ]
+    },
+    "1a27bbabb118973f": {
+      "stopped": true,
+      "stopped_ts": 1797885235.942327,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "rabota@rossko.ru"
+      ]
+    },
+    "1a219914c876a4ea": {
+      "used": [
+        "0:2:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a214ce23b14c166": {
+      "used": [
+        "0:1:3",
+        "0:2:1"
+      ],
+      "holiday_sent": true,
+      "count": 1,
+      "last_sent_ts": 1798049482.7458935
+    },
+    "1a2198a7641e0892": {
+      "used": [
+        "0:5:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a21d5498d673162": {
+      "used": [
+        "0:5:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a21d9fd51177482": {
+      "used": [
+        "0:4:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a21de3b04ad843c": {
+      "used": [
+        "0:8:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a21d9f88d4a5de4": {
+      "used": [
+        "0:6:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e1a55d2e3b92": {
+      "used": [
+        "0:6:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e1dd7fb14b56": {
+      "used": [
+        "0:7:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e2f3382eb996": {
+      "used": [
+        "0:4:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e65edb95ac7a": {
+      "used": [
+        "0:8:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e76f9e6862f5": {
+      "used": [
+        "0:0:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e831697af89e": {
+      "used": [
+        "0:5:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a21e860e8e1202d": {
+      "used": [
+        "0:3:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a21ed3331c83c0f": {
+      "used": [
+        "0:4:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a21eecdb186c050": {
+      "used": [
+        "0:1:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a21f2ce8a720630": {
+      "used": [
+        "0:8:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a22da6b31f73b1e": {
+      "used": [
+        "0:2:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a22dc3deb342ae2": {
+      "used": [
+        "0:3:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a22dc866a5cef35": {
+      "used": [
+        "0:5:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a22dd5fb8e8007a": {
+      "used": [
+        "0:8:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a22df03692a50fd": {
+      "used": [
+        "0:8:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a22e28070c1ca49": {
+      "used": [
+        "0:5:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a22e49f83587996": {
+      "used": [
+        "0:4:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a22e4dac43a1c6f": {
+      "used": [
+        "0:0:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a22e834a23200b0": {
+      "used": [
+        "0:4:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a231e0d58681403": {
+      "used": [
+        "0:0:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a2323e933a426af": {
+      "used": [
+        "0:5:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23298a9097524d": {
+      "used": [
+        "0:0:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a232a27d3999708": {
+      "used": [
+        "0:4:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a232b33b9515a22": {
+      "used": [
+        "0:3:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a232bb545e9d814": {
+      "used": [
+        "0:5:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a231dfbe5d0fd81": {
+      "used": [
+        "0:1:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a232d385d0f4f6b": {
+      "used": [
+        "0:8:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a232f0a0686f332": {
+      "used": [
+        "0:3:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a2330a8a0ba3f58": {
+      "used": [
+        "0:7:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a232e16e9169db7": {
+      "used": [
+        "0:6:1",
+        "0:1:2"
+      ],
+      "holiday_sent": true,
+      "count": 1,
+      "last_sent_ts": 1798049552.7954223
+    },
+    "1a2379ae3582984b": {
+      "used": [
+        "0:0:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a237c2eb6f745ba": {
+      "used": [
+        "0:5:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a238240e7e53e1d": {
+      "used": [
+        "0:8:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a2382ca5bc783b6": {
+      "used": [
+        "0:0:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a238306845f1181": {
+      "used": [
+        "0:6:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23834e9a6ac088": {
+      "used": [
+        "0:5:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a238413f9eca61d": {
+      "used": [
+        "0:3:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23852b9528a9b3": {
+      "used": [
+        "0:6:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23856900e378f3": {
+      "used": [
+        "0:4:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a238671b8238c88": {
+      "used": [
+        "0:2:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a238709972ae049": {
+      "used": [
+        "0:3:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a238740a7fdda28": {
+      "used": [
+        "0:2:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a23878b445c9db6": {
+      "used": [
+        "0:2:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a2387b1863cc23d": {
+      "used": [
+        "0:0:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23880ff8d77d58": {
+      "used": [
+        "0:7:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a23884d5954ae53": {
+      "used": [
+        "0:7:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a2388838fd5d394": {
+      "used": [
+        "0:5:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23895ae0ada952": {
+      "used": [
+        "0:1:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d1e511150740": {
+      "used": [
+        "0:3:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d25e316d4ab3": {
+      "used": [
+        "0:1:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d277b8881908": {
+      "used": [
+        "0:7:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d37fa560e81f": {
+      "used": [
+        "0:0:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d3a6b35657d3": {
+      "used": [
+        "0:7:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d40deb024b66": {
+      "used": [
+        "0:1:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d4b0008d0dc8": {
+      "used": [
+        "0:6:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d4cce20e000a": {
+      "used": [
+        "0:0:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d5102df77df2": {
+      "used": [
+        "0:1:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d5510c2cf2eb": {
+      "used": [
+        "0:8:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d574cd984434": {
+      "used": [
+        "0:2:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a23d9823f584ce0": {
+      "used": [
+        "0:6:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23da796765a13e": {
+      "used": [
+        "0:6:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23db7db64cbe41": {
+      "used": [
+        "0:0:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a23dba815c76747": {
+      "used": [
+        "0:4:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a23dd9068ab8a69": {
+      "used": [
+        "0:0:1"
+      ],
+      "holiday_sent": true
+    },
+    "1a23ddc93d819d72": {
+      "used": [
+        "0:2:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23de15e62da5a9": {
+      "used": [
+        "0:0:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a23de2ca14fe567": {
+      "used": [
+        "0:7:2"
+      ],
+      "holiday_sent": true
+    },
+    "1a25109d0216f827": {
+      "used": [
+        "0:3:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a241f06c6c69862": {
+      "used": [
+        "0:6:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a24286f8c1b0bdd": {
+      "used": [
+        "0:7:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a2428b727f441a3": {
+      "used": [
+        "0:2:0"
+      ],
+      "holiday_sent": true
+    },
+    "1a24299339836d7c": {
+      "used": [
+        "0:4:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a242a08cd71d4ae": {
+      "used": [
+        "0:6:4"
+      ],
+      "holiday_sent": true
+    },
+    "1a242a2f6f8877e5": {
+      "used": [
+        "0:7:3"
+      ],
+      "holiday_sent": true
+    },
+    "1a242ac370ea4fc4": {
+      "used": [
+        "0:0:3"
+      ]
+    },
+    "1a242afb5284d316": {
+      "used": [
+        "0:3:3"
+      ]
+    },
+    "1a242c9eda67a256": {
+      "used": [
+        "0:7:4"
+      ]
+    },
+    "1a242d875f36e162": {
+      "used": [
+        "0:8:0"
+      ]
+    },
+    "1a24310af1395597": {
+      "used": [
+        "0:1:2"
+      ]
+    },
+    "1a2431f7c4369174": {
+      "used": [
+        "0:0:3"
+      ]
+    },
+    "1a2432839f74c324": {
+      "used": [
+        "0:1:1"
+      ]
+    },
+    "1a2432af4631c49f": {
+      "used": [
+        "0:8:3"
+      ]
+    },
+    "1a2432be157c5897": {
+      "used": [
+        "0:7:0"
+      ]
+    },
+    "1a2515ac52def16d": {
+      "used": [
+        "0:2:2"
+      ]
+    },
+    "1a2519256164b2b4": {
+      "used": [
+        "0:4:0"
+      ]
+    },
+    "1a25193b9917ea97": {
+      "used": [
+        "0:5:1"
+      ]
+    },
+    "1a251bb88fa5b564": {
+      "used": [
+        "0:0:0"
+      ]
+    },
+    "1a251cb958d0716a": {
+      "used": [
+        "0:1:0"
+      ]
+    },
+    "1a251d2d4b2e8670": {
+      "used": [
+        "0:0:0"
+      ]
+    },
+    "1a251d430e41fe06": {
+      "used": [
+        "0:2:4"
+      ]
+    },
+    "1a252177b1e83c3a": {
+      "used": [
+        "0:0:4"
+      ]
+    },
+    "1a25253649b2a027": {
+      "used": [
+        "0:4:0"
+      ]
+    },
+    "1a2525f4d22cd877": {
+      "used": [
+        "0:6:1"
+      ]
+    },
+    "1a2567617fd1690b": {
+      "used": [
+        "0:1:3"
+      ]
+    },
+    "1a256b040fe4aafb": {
+      "used": [
+        "0:4:4"
+      ]
+    },
+    "1a257153427a4169": {
+      "used": [
+        "0:3:2"
+      ]
+    },
+    "1a2571c49ab7d64e": {
+      "used": [
+        "0:3:0"
+      ]
+    },
+    "1a25725a4928d504": {
+      "used": [
+        "0:5:2"
+      ]
+    },
+    "1a257320c57bbe4f": {
+      "used": [
+        "0:1:4"
+      ]
+    },
+    "1a257341e6287a8d": {
+      "used": [
+        "0:5:3"
+      ]
+    },
+    "1a2574b458846308": {
+      "used": [
+        "0:4:1"
+      ]
+    },
+    "1a25757abc5cbec0": {
+      "used": [
+        "0:8:4"
+      ]
+    },
+    "1a2576a20275c5e7": {
+      "used": [
+        "0:8:1"
+      ]
+    },
+    "1a25b349ddf67788": {
+      "used": [
+        "0:8:3"
+      ]
+    },
+    "1a25c2a20a247a60": {
+      "used": [
+        "0:6:3"
+      ]
+    },
+    "1a25c4375a95de72": {
+      "used": [
+        "0:7:3"
+      ]
+    },
+    "1a25c47919c31c0d": {
+      "used": [
+        "0:2:1"
+      ]
+    },
+    "1a25c5350d41435a": {
+      "used": [
+        "0:1:2"
+      ]
+    },
+    "1a25c5eebad92417": {
+      "used": [
+        "0:2:2"
+      ]
+    },
+    "1a25c665aebe2fa0": {
+      "used": [
+        "0:5:2"
+      ]
+    },
+    "1a25c701ee12e423": {
+      "used": [
+        "0:4:4"
+      ]
+    },
+    "1a25c76989462d7d": {
+      "used": [
+        "0:7:4"
+      ]
+    },
+    "1a25c7ca3d1a5084": {
+      "used": [
+        "0:0:2"
+      ]
+    },
+    "1a25c7e38591ac7e": {
+      "used": [
+        "0:3:4"
+      ]
+    },
+    "1a25c8442fd015c1": {
+      "used": [
+        "0:3:3"
+      ]
+    },
+    "1a25cad2b6511647": {
+      "used": [
+        "0:5:4"
+      ]
+    },
+    "1a25cb72fc5c4c53": {
+      "used": [
+        "0:0:0"
+      ]
+    },
+    "1a25cbd69b5cf4e7": {
+      "used": [
+        "0:4:2"
+      ]
+    },
+    "1a26047ed0dd536c": {
+      "used": [
+        "0:8:0"
+      ]
+    },
+    "1a2609c8e8cdce22": {
+      "used": [
+        "0:3:0"
+      ]
+    },
+    "1a260a22e10fdcf7": {
+      "used": [
+        "0:3:3"
+      ]
+    },
+    "1a260efc61dd3365": {
+      "used": [
+        "0:7:1"
+      ]
+    },
+    "1a260f0f834386ec": {
+      "used": [
+        "0:0:4"
+      ]
+    },
+    "1a261095a3739bf6": {
+      "used": [
+        "0:2:3"
+      ]
+    },
+    "1a261366f3ed998d": {
+      "used": [
+        "0:2:2"
+      ],
+      "stopped": true,
+      "stopped_ts": 1798124061.951864,
+      "stopped_reason": "reply",
+      "recipients": [
+        "admin@agoraorigin.com"
+      ],
+      "repliers": [
+        "admin@agoraorigin.com"
+      ]
+    },
+    "1a2613977342e055": {
+      "used": [
+        "0:6:1"
+      ]
+    },
+    "1a2613d90250734d": {
+      "used": [
+        "0:6:3"
+      ]
+    },
+    "1a26142ed0912f9c": {
+      "used": [
+        "0:8:3"
+      ]
+    },
+    "1a26144a7e1056c9": {
+      "used": [
+        "0:1:3"
+      ]
+    },
+    "1a261470986449b1": {
+      "used": [
+        "0:0:4",
+        "0:1:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049897.3023992
+    },
+    "1a2615e8f1802982": {
+      "used": [
+        "0:6:1"
+      ]
+    },
+    "1a2616351352d2cf": {
+      "used": [
+        "0:2:3"
+      ]
+    },
+    "1a261935b6229c2f": {
+      "used": [
+        "0:0:4"
+      ]
+    },
+    "1a261a4a044a926a": {
+      "used": [
+        "0:6:4"
+      ]
+    },
+    "1a261b0b4e43dcaf": {
+      "used": [
+        "0:6:1"
+      ]
+    },
+    "1a266ca0bdb1dc0d": {
+      "used": [
+        "0:2:1"
+      ]
+    },
+    "1a266d0d988b0321": {
+      "used": [
+        "0:8:1"
+      ]
+    },
+    "1a266d9250b5a367": {
+      "used": [
+        "0:2:0"
+      ]
+    },
+    "1a266e9211091195": {
+      "used": [
+        "0:2:2"
+      ]
+    },
+    "1a266f1551417ee3": {
+      "used": [
+        "0:3:0"
+      ]
+    },
+    "1a266f3dd2b967b6": {
+      "used": [
+        "0:5:3"
+      ]
+    },
+    "1a2672e42046ecf8": {
+      "used": [
+        "0:0:4"
+      ]
+    },
+    "1a26733185302767": {
+      "used": [
+        "0:2:3"
+      ]
+    },
+    "1a26744763847b5d": {
+      "used": [
+        "0:1:3"
+      ]
+    },
+    "1a275b7d616fbb35": {
+      "used": [
+        "0:6:0"
+      ]
+    },
+    "1a275da2e0eb5710": {
+      "used": [
+        "0:8:4"
+      ]
+    },
+    "1a275fd718993c69": {
+      "used": [
+        "0:2:0"
+      ]
+    },
+    "1a27619c9ef422cb": {
+      "used": [
+        "0:0:2"
+      ]
+    },
+    "1a2761ad86bc524b": {
+      "used": [
+        "0:0:3"
+      ]
+    },
+    "1a2762bbe0c53ac9": {
+      "used": [
+        "0:7:4"
+      ]
+    },
+    "1a2761e3f4d7059b": {
+      "used": [
+        "0:2:1"
+      ]
+    },
+    "1a27636b939552fe": {
+      "used": [
+        "0:1:0"
+      ]
+    },
+    "1a27a9d91a81ba15": {
+      "used": [
+        "0:2:1"
+      ]
+    },
+    "1a27aa9dc94f692e": {
+      "used": [
+        "0:0:0"
+      ]
+    },
+    "1a27ab0bad90f531": {
+      "used": [
+        "0:5:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890213.0955172
+    },
+    "1a27ac16e39afc04": {
+      "used": [
+        "0:7:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890262.7720509
+    },
+    "1a27ac6d4e52bb04": {
+      "used": [
+        "0:0:2",
+        "1:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890321.4460733,
+      "pending_ts": 1798124332.8377984
+    },
+    "1a27afa3ca268c16": {
+      "used": [
+        "0:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890378.827061
+    },
+    "1a27b313d5c9fec6": {
+      "used": [
+        "0:3:4",
+        "1:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890449.54602,
+      "pending_ts": 1798124333.6835358
+    },
+    "1a27b3f3a58060cf": {
+      "used": [
+        "0:2:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890501.3460972
+    },
+    "1a27b4424c2414eb": {
+      "used": [
+        "0:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890547.5110164
+    },
+    "1a27b4d64165b86a": {
+      "used": [
+        "0:4:0",
+        "1:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890609.2356677,
+      "pending_ts": 1798124334.628806
+    },
+    "1a27b4ea3980d76b": {
+      "used": [
+        "0:3:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890680.7701766
+    },
+    "1a27b4ff03c09329": {
+      "used": [
+        "0:4:3",
+        "1:0:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890750.504838,
+      "pending_ts": 1798124335.540451
+    },
+    "1a27b50fbba55555": {
+      "used": [
+        "0:4:4",
+        "1:2:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890819.3328874,
+      "pending_ts": 1798124336.4006336
+    },
+    "1a27b5202401f5d1": {
+      "used": [
+        "0:0:3",
+        "1:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890871.2409725,
+      "pending_ts": 1798124337.9250588
+    },
+    "1a27b54ad868539b": {
+      "used": [
+        "0:6:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890931.2385058
+    },
+    "1a27b565ff62a2a0": {
+      "used": [
+        "0:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797890982.1312592
+    },
+    "1a27b647f297d487": {
+      "used": [
+        "0:8:0",
+        "1:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891055.5604782,
+      "pending_ts": 1798124338.778414
+    },
+    "1a27b6952fe4e001": {
+      "used": [
+        "0:2:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891115.26016
+    },
+    "1a27b700e1c5d409": {
+      "used": [
+        "0:8:3",
+        "1:4:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891162.970624,
+      "pending_ts": 1798124339.6516805
+    },
+    "1a27b72fe2bdb429": {
+      "used": [
+        "0:4:3",
+        "1:8:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891231.8854613,
+      "pending_ts": 1798124340.3208134
+    },
+    "1a27b859f709a746": {
+      "used": [
+        "0:4:1",
+        "1:4:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891303.8217628,
+      "pending_ts": 1798124341.1167586
+    },
+    "1a27b8679d1a66fd": {
+      "used": [
+        "0:2:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891366.6441154
+    },
+    "1a27b8ad5431f61c": {
+      "used": [
+        "0:7:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891440.6794534
+    },
+    "1a27b8f72ad241e4": {
+      "used": [
+        "0:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891488.600904
+    },
+    "1a27b95eb526ab36": {
+      "used": [
+        "0:0:2",
+        "1:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891554.5486062,
+      "pending_ts": 1798124341.935306
+    },
+    "1a27b9a7ffb14d71": {
+      "used": [
+        "0:2:5",
+        "1:7:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891614.4425464,
+      "pending_ts": 1798124342.588474
+    },
+    "1a27b9ea09cb9960": {
+      "used": [
+        "0:0:2",
+        "1:2:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891670.5682247,
+      "pending_ts": 1798124343.2582026
+    },
+    "1a27b9f9c814fce1": {
+      "used": [
+        "0:5:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891720.641919
+    },
+    "1a2802c8d686ed08": {
+      "used": [
+        "0:6:1",
+        "1:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891796.1178346,
+      "pending_ts": 1798124344.0947485
+    },
+    "1a2803d63e06d9ef": {
+      "used": [
+        "0:8:5",
+        "1:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891866.0870426,
+      "pending_ts": 1798124344.9277785
+    },
+    "1a2807e39d123377": {
+      "used": [
+        "0:5:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891920.6914597
+    },
+    "1a280968642a584e": {
+      "used": [
+        "0:4:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797891974.3343146
+    },
+    "1a2809bd9266d401": {
+      "used": [
+        "0:5:2",
+        "1:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892027.0238345,
+      "pending_ts": 1798124345.6396577
+    },
+    "1a284a0924cc3afe": {
+      "used": [
+        "0:3:2",
+        "1:2:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892084.4702907,
+      "pending_ts": 1798124346.4411116
+    },
+    "1a284a74c75e1530": {
+      "used": [
+        "0:1:4",
+        "1:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892144.4783895,
+      "pending_ts": 1798124347.222807
+    },
+    "1a284d3fd5673b70": {
+      "used": [
+        "0:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892200.6983438
+    },
+    "1a284dfb594d6fe8": {
+      "used": [
+        "0:3:2",
+        "1:5:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892268.380742,
+      "pending_ts": 1798124347.8668885
+    },
+    "1a284f6119bfb673": {
+      "used": [
+        "0:0:1",
+        "1:8:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892338.2178676,
+      "pending_ts": 1798124348.7035625
+    },
+    "1a2852b71ee36cef": {
+      "used": [
+        "0:6:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892395.6478434
+    },
+    "1a28535f88f7b5bf": {
+      "used": [
+        "0:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892451.4055219
+    },
+    "1a2853e9064dfb7e": {
+      "used": [
+        "0:2:0",
+        "1:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892512.2987213,
+      "pending_ts": 1798124349.4953833
+    },
+    "1a285460d7e3974b": {
+      "used": [
+        "0:0:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892560.1184442
+    },
+    "1a2854850d7dd00c": {
+      "used": [
+        "0:5:1",
+        "1:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892618.408678,
+      "pending_ts": 1798124350.2884052
+    },
+    "1a2854d918e34ed8": {
+      "used": [
+        "0:0:2",
+        "1:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892690.3678603,
+      "pending_ts": 1798124351.3336365
+    },
+    "1a2855783ba25584": {
+      "used": [
+        "0:6:5",
+        "1:0:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1797892756.5225265,
+      "pending_ts": 1798124352.2709424
+    },
+    "1a2855da038ce64c": {
+      "used": [
+        "0:5:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047232.5954869
+    },
+    "1a285664431973a0": {
+      "used": [
+        "0:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047268.0174296
+    },
+    "1a2856ea09faa989": {
+      "used": [
+        "0:3:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047305.559761
+    },
+    "1a2857a10f0a02ff": {
+      "used": [
+        "0:1:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047342.004632
+    },
+    "1a285804953c58b1": {
+      "used": [
+        "0:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047379.0875618
+    },
+    "1a28592e49d007c1": {
+      "used": [
+        "0:0:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047413.3334365
+    },
+    "1a285c69ad3449b3": {
+      "used": [
+        "0:8:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047452.5906775
+    },
+    "1a285c9cf1e22454": {
+      "used": [
+        "0:5:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047483.6485207
+    },
+    "1a285d436b61f64b": {
+      "used": [
+        "0:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047516.2899327
+    },
+    "1a28a1d7d8ef2d38": {
+      "used": [
+        "0:2:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047550.7501202
+    },
+    "1a28a4c8679531d4": {
+      "used": [
+        "0:1:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047583.2756855
+    },
+    "1a28a6be27f4ea0a": {
+      "used": [
+        "0:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047622.0762281
+    },
+    "1a28a6db3dea4989": {
+      "used": [
+        "0:7:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047654.4086943
+    },
+    "1a28a70bbf4412fc": {
+      "used": [
+        "0:5:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798047686.831304
+    },
+    "1a28a77074a3573c": {
+      "used": [
+        "0:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798052528.0,
+      "stopped": true,
+      "stopped_ts": 1798124061.951864,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "ceo@awalimgroup.com"
+      ]
+    },
+    "1a28a7a1fe7037e2": {
+      "used": [
+        "0:5:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048127.3001442
+    },
+    "1a28a7d2acab127e": {
+      "used": [
+        "0:0:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048163.2275567
+    },
+    "1a28a805aac09985": {
+      "used": [
+        "0:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048195.0514853
+    },
+    "1a28a818986c720a": {
+      "used": [
+        "0:8:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048235.3176284
+    },
+    "1a28a865e31ffe81": {
+      "used": [
+        "0:7:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048275.5591552
+    },
+    "1a28a8a9e5da70da": {
+      "used": [
+        "0:2:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048308.5074902
+    },
+    "1a28a8da851a56d5": {
+      "used": [
+        "0:8:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048343.9453235
+    },
+    "1a28a6efebf53e45": {
+      "used": [
+        "0:8:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048375.7661896
+    },
+    "1a28a9468856a81a": {
+      "used": [
+        "0:1:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048408.3586292
+    },
+    "1a28a9736356537d": {
+      "used": [
+        "0:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048443.7072809
+    },
+    "1a28a9837afbef8a": {
+      "used": [
+        "0:1:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048482.8307376
+    },
+    "1a28a9980ce8e23e": {
+      "used": [
+        "0:8:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048517.6411848
+    },
+    "1a22dfd0d88f41fc": {
+      "used": [
+        "0:7:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048554.9300406
+    },
+    "1a28aa5593e5cd76": {
+      "used": [
+        "0:8:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048585.6363223
+    },
+    "1a28aa6cb7cd084f": {
+      "used": [
+        "0:6:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048622.7165298
+    },
+    "1a28aa94c1b2c964": {
+      "used": [
+        "0:0:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048655.1696599
+    },
+    "1a28aaa88695c9b9": {
+      "used": [
+        "0:8:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048689.4371605
+    },
+    "1a28a738b8d9cecf": {
+      "used": [
+        "0:4:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048727.3721788
+    },
+    "1a28aab1fbeb8c77": {
+      "used": [
+        "0:5:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048763.0416164
+    },
+    "1a28aabed7cfedaa": {
+      "used": [
+        "0:5:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048803.6214867
+    },
+    "1a28aaf74ba68fc0": {
+      "used": [
+        "0:6:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048835.7945743
+    },
+    "1a28ab0469e79acd": {
+      "used": [
+        "0:0:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048872.1384532
+    },
+    "1a28ab6b2df5149e": {
+      "used": [
+        "0:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048910.272302
+    },
+    "1a28ab76eb726461": {
+      "used": [
+        "0:6:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048948.2555215
+    },
+    "1a28aba23b921c05": {
+      "used": [
+        "0:8:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798048984.3692424
+    },
+    "1a28abd816d88f9b": {
+      "used": [
+        "0:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049018.750273
+    },
+    "1a28ac4de90ebcb4": {
+      "used": [
+        "0:2:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049051.0826988
+    },
+    "1a28adb6b3793bd3": {
+      "used": [
+        "0:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049091.2911344
+    },
+    "1a28adf59603aefd": {
+      "used": [
+        "0:6:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049129.501456
+    },
+    "1a29972616752f9b": {
+      "stopped": true,
+      "stopped_ts": 1797889813.419935,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@trussen.app"
+      ]
+    },
+    "1a299abc27414c3c": {
+      "stopped": true,
+      "stopped_ts": 1797889813.419935,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@trussen.app"
+      ]
+    },
+    "1a16ada518c3d50a": {
+      "used": [
+        "0:4:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049163.8648493
+    },
+    "1a17907e0845eae2": {
+      "used": [
+        "0:0:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049203.346261
+    },
+    "1a17dce508b97e9e": {
+      "used": [
+        "0:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049238.544178
+    },
+    "1a17ddb037e1925d": {
+      "used": [
+        "0:7:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049275.7267523
+    },
+    "1a1c726c626e5309": {
+      "used": [
+        "0:4:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049309.5691702
+    },
+    "1a17e58bdff924ed": {
+      "used": [
+        "0:3:1"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049344.97857
+    },
+    "1a20928b44b4a2e5": {
+      "used": [
+        "0:5:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049377.878887
+    },
+    "1a213858e79d6b96": {
+      "used": [
+        "0:3:3"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049412.7523377
+    },
+    "1a214720d61734ae": {
+      "used": [
+        "0:3:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049451.8040798
+    },
+    "1a23dca00a124bee": {
+      "used": [
+        "0:5:5"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049795.256018
+    },
+    "1a25c82e2575c1a5": {
+      "used": [
+        "0:2:4"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049828.6762471
+    },
+    "1a26044b22b7787e": {
+      "used": [
+        "0:7:2"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798049861.5604758
+    },
+    "1a2a4b73ef748681": {
+      "stopped": true,
+      "stopped_ts": 1798124061.951864,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "info@briqmind.com"
+      ]
+    },
+    "1a29ac221bc9af1d": {
+      "stopped": true,
+      "stopped_ts": 1798124061.951864,
+      "stopped_reason": "bounce",
+      "recipients": [
+        "careers@swiftguest.com"
+      ]
+    },
+    "1a28ac8468a41bc4": {
+      "used": [
+        "0:8:2"
+      ],
+      "pending_ts": 1798124322.804526
+    },
+    "1a2994d69d6bc788": {
+      "used": [
+        "0:4:0"
+      ],
+      "pending_ts": 1798124323.47386
+    },
+    "1a2997b7a48bcb59": {
+      "used": [
+        "0:4:4"
+      ],
+      "pending_ts": 1798124324.2795572
+    },
+    "1a2998a8a37f8199": {
+      "used": [
+        "0:5:4"
+      ],
+      "pending_ts": 1798124325.129219
+    },
+    "1a299aa4535ab77d": {
+      "used": [
+        "0:8:4"
+      ],
+      "pending_ts": 1798124325.8022048
+    },
+    "1a299ae06f2da541": {
+      "used": [
+        "0:6:4"
+      ],
+      "pending_ts": 1798124326.607862
+    },
+    "1a299b7a281af2dc": {
+      "used": [
+        "0:1:0"
+      ],
+      "pending_ts": 1798124327.4123101
+    },
+    "1a299eee4257586b": {
+      "used": [
+        "0:0:0"
+      ],
+      "pending_ts": 1798124328.0861673
+    },
+    "1a299f0a4d88375a": {
+      "used": [
+        "0:1:2"
+      ],
+      "pending_ts": 1798124328.8940673
+    },
+    "1a299f4ff901bc3c": {
+      "used": [
+        "0:2:2"
+      ],
+      "pending_ts": 1798124329.5667894
+    },
+    "1a299f8a26ffc498": {
+      "used": [
+        "0:3:4"
+      ],
+      "pending_ts": 1798124330.3710728
+    },
+    "1a29a0683e28db5c": {
+      "used": [
+        "0:7:2"
+      ],
+      "pending_ts": 1798124331.1715083
+    },
+    "1a29a09f10311dc2": {
+      "used": [
+        "0:6:2"
+      ],
+      "pending_ts": 1798124331.9592621
+    },
+    "1a29aa42e390ffe1": {
+      "used": [
+        "0:5:0"
+      ],
+      "pending_ts": 1798124337.2335582
+    },
+    "1a299f1434757832": {
+      "used": [
+        "0:3:4"
+      ],
+      "pending_ts": 1798124353.2124095
+    },
+    "1a29e325ee0a1de4": {
+      "used": [
+        "0:7:2"
+      ],
+      "pending_ts": 1798124353.9984963
+    },
+    "1a29e3efec093f23": {
+      "used": [
+        "0:5:0"
+      ],
+      "count": 1,
+      "last_sent_ts": 1798124835.4104111
+    }
+  }
+}
